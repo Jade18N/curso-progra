@@ -7,6 +7,7 @@ Tema: Sistema de registro y análisis de notas de estudiantes
 */
 
 #include <iostream>
+#include <string>
 using namespace std;
 
 int main (){
@@ -31,6 +32,8 @@ int main (){
 switch(opcion) {
             case 1:
                 cout << "Seleccionaste la opcion 1 " << endl;
+                do {
+                cout << "Ingrese la cantidad de estudiantes: ";
                 cin>> cantidad;
                 if(cantidad < 1 || cantidad > 20){
                     cout<< "cantidad invalida"<< endl;
@@ -168,7 +171,7 @@ switch(opcion) {
                 break;
             default:
                 cout << "La opcion seleccionada es invalida" << endl;
-        }
+             }
 
     } while(opcion != 7);
 
