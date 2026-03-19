@@ -31,6 +31,31 @@ int main (){
 switch(opcion) {
             case 1:
                 cout << "Seleccionaste la opcion 1 " << endl;
+                cin>> cantidad;
+                if(cantidad < 1 || cantidad > 20){
+                    cout<< "cantidad invalida"<< endl;
+                }
+                 } while(cantidad < 1 || cantidad > 20);
+//se usa cin.ignore para limpiar el enter que se guardo anteriormente
+                cin.ignore();
+                for(int i = 0; i < cantidad; i++) {
+                    cout << "Ingrese el nombre del estudiante " << i + 1 << ": ";
+                    getline(cin, nombres[i]);
+
+                    do {
+                        cout << "Ingrese la nota de " << nombres[i] << ": ";
+                        cin >> notas[i];
+
+                        if(notas[i] < 0 || notas[i] > 20) {
+                            cout << "Nota invalida recuerde que debe ser de 0 a 20" << endl;
+                        }
+
+                    } while(notas[i] < 0 || notas[i] > 20);
+
+                    cin.ignore();
+                }
+
+                cout << "Datos registrados correctamente" << endl;
                 break;
             case 2:
                 cout << "Seleccionaste la opcion 2" << endl;
