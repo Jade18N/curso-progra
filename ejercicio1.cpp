@@ -10,7 +10,7 @@ Tema: Sistema de registro y análisis de notas de estudiantes
 using namespace std;
 
 int main (){
-    //Definir las variables
+//Definir las variables
     string nombres[20];
     float notas[20];
     int cantidad = 0, opcion ;
@@ -27,4 +27,34 @@ int main (){
         cout << "Ingrese una opcion: ";
         cin >> opcion;
     
+// Evalúa el valor de la opción elegida por el usuario
+switch(opcion) {
+            case 1:
+                cout << "Seleccionaste la opcion 1 " << endl;
+                break;
+            case 2:
+                cout << "Seleccionaste la opcion 2" << endl;
+                break;
+            case 3:
+                cout << "Seleccionaste la opcion 3" << endl;
+                break;
+            case 4:
+                cout << "Seleccionaste la opcion 4" << endl;
+                break;
+            case 5:
+                cout << "Seleccionaste la opcion 5" << endl;
+                break;
+            case 6:
+                cout << "Seleccionaste la opcion 6" << endl;
+                break;
+            case 7:
+                cout << "Saliendo del programa..." << endl;
+                break;
+            default:
+                cout << "La opcion seleccionada es invalida" << endl;
+        }
+
+    } while(opcion != 7);
+
+    return 0;
 }
