@@ -114,6 +114,23 @@ switch(opcion) {
                 break;
             case 5:
                 cout << "Seleccionaste la opcion 5" << endl;
+                if(cantidad == 0) {
+                    cout << "No hay estudiantes registrados" << endl;
+                } else {
+                    int aprobados = 0;
+                    int reprobados = 0;
+
+                    for(int i = 0; i < cantidad; i++) {
+                        if(notas[i] >= 14) {
+                            aprobados++;
+                        } else {
+                            reprobados++;
+                        }
+                    }
+
+                    cout << "Aprobados: " << aprobados << endl;
+                    cout << "Reprobados: " << reprobados << endl;
+                }
                 break;
             case 6:
                 cout << "Seleccionaste la opcion 6" << endl;
