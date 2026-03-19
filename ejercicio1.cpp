@@ -134,6 +134,34 @@ switch(opcion) {
                 break;
             case 6:
                 cout << "Seleccionaste la opcion 6" << endl;
+                 if(cantidad == 0) {
+                    cout << "No hay estudiantes registrados" << endl;
+                } else {
+                    string buscado;
+                    bool encontrado = false;
+
+                    cout << "Ingrese el nombre a buscar: ";
+                        cin >> buscado;
+
+                    for(int i = 0; i < cantidad; i++) {
+                        if(nombres[i] == buscado) {
+                            cout << "Nombre: " << nombres[i] << endl;
+                            cout << "Nota: " << notas[i] << endl;
+
+                            if(notas[i] >= 14) {
+                                cout << "Estado: Aprobado" << endl;
+                            } else {
+                                cout << "Estado: Reprobado" << endl;
+                            }
+
+                            encontrado = true;
+                        }
+                    }
+
+                    if(encontrado == false) {
+                        cout << "Estudiante no encontrado" << endl;
+                    }
+                }
                 break;
             case 7:
                 cout << "Saliendo del programa..." << endl;
