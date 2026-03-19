@@ -63,7 +63,7 @@ switch(opcion) {
                  if(cantidad == 0) {
                     cout << "No hay estudiantes registrados" << endl;
                 } else {
-                    cout << "\n Listado de estudiantes:" << endl;
+                    cout << "\nListado de estudiantes:" << endl;
                     for(int i = 0; i < cantidad; i++) {
                         cout << i + 1 << ". " << nombres[i] << " - " << notas[i] << endl;
                     }
@@ -71,9 +71,24 @@ switch(opcion) {
                 break;
             case 3:
                 cout << "Seleccionaste la opcion 3" << endl;
+                 if(cantidad == 0) {
+                    cout << "No hay estudiantes registrados" << endl;
+                } else {
+                    float suma = 0;
+                    float promedio;
+
+                    for(int i = 0; i < cantidad; i++) {
+                        suma = suma + notas[i];
+                    }
+
+                    promedio = suma / cantidad;
+
+                    cout << "Promedio general: " << promedio << endl;
+                }
                 break;
             case 4:
                 cout << "Seleccionaste la opcion 4" << endl;
+                
                 break;
             case 5:
                 cout << "Seleccionaste la opcion 5" << endl;
