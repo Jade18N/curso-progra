@@ -88,7 +88,29 @@ switch(opcion) {
                 break;
             case 4:
                 cout << "Seleccionaste la opcion 4" << endl;
-                
+                if(cantidad == 0) {
+                    cout << "No hay estudiantes registrados" << endl;
+                } else {
+                    float mayor = notas[0];
+                    float menor = notas[0];
+                    string nombreMayor = nombres[0];
+                    string nombreMenor = nombres[0];
+
+                    for(int i = 1; i < cantidad; i++) {
+                        if(notas[i] > mayor) {
+                            mayor = notas[i];
+                            nombreMayor = nombres[i];
+                        }
+
+                        if(notas[i] < menor) {
+                            menor = notas[i];
+                            nombreMenor = nombres[i];
+                        }
+                    }
+
+                    cout << "Nota mayor: " << nombreMayor << " - " << mayor << endl;
+                    cout << "Nota menor: " << nombreMenor << " - " << menor << endl;
+                }
                 break;
             case 5:
                 cout << "Seleccionaste la opcion 5" << endl;
