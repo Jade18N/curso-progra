@@ -56,9 +56,18 @@ switch(opcion) {
                 }
 
                 cout << "Datos registrados correctamente" << endl;
+
                 break;
             case 2:
                 cout << "Seleccionaste la opcion 2" << endl;
+                 if(cantidad == 0) {
+                    cout << "No hay estudiantes registrados" << endl;
+                } else {
+                    cout << "\n Listado de estudiantes:" << endl;
+                    for(int i = 0; i < cantidad; i++) {
+                        cout << i + 1 << ". " << nombres[i] << " - " << notas[i] << endl;
+                    }
+                }
                 break;
             case 3:
                 cout << "Seleccionaste la opcion 3" << endl;
